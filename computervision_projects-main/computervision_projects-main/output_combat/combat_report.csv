@@ -1,0 +1,3 @@
+frame,ts,active_aircraft,active_drones,avg_speed_kmh,max_threat,top_target_id,airspace_density_pct,collision_risks
+40,2026-07-16T14:09:10.205629,0,0,0,0.0,-1,0.0,0
+80,2026-07-16T14:09:22.456344,0,0,0,0.0,-1,0.0,0
